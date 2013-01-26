@@ -9,3 +9,6 @@ Scott Inglis
 Josue Pacheco (joshua, josh)
 * josuedev@gmail.com
 * 604-417-7031
+
+Devindra Payment
+* devindra@shaw.ca
