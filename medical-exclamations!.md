@@ -1,8 +1,8 @@
 - power up
 - pass the scalpel
 - he's crashing!
-- get out of my way
-- this heart is in asystole (pronunciation guide?), it is useless to me
+- outta the way!
+- this heart is in asystole (pronunciation guide?), it's useless to me
 - check for infection
 - check this patient's BP
-- 
+- I'm a doctor dammit, not a marathon runner!
