@@ -5,6 +5,7 @@ Veronika D
 Scott Inglis
 * sdcinglis@gmail.com
 * 778-837-2819
+* Skype: Cyborg771
 
 Josue Pacheco (joshua, josh)
 * josuedev@gmail.com
