@@ -22,3 +22,11 @@ Isha
 Jeremy Krentz
 * krentzj@gmail.com
 * 778-996-8557
+
+Devon Edwards
+d.ej.edwards@gmail.com
+604 833 9239
+
+Mary Pilon
+marylpilon@gmail.com
+778 866 4066
