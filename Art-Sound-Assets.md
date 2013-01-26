@@ -17,11 +17,11 @@ Obstacles (possibilities, we should probably pick one for each kind of action an
 - Loose electrical wires (Slide)
 
 Background
+- Patient's room + patient
 - Generic hallway (looping)
-- Hallway w/ door
-- Hallway w/ window
-- Hallway w/ operating theater
-- (we could do it as separate image files for each of these variants or just have door and windows images that we layer on top of the looping generic hallway)
+- Door
+- Window
+- Operating theater door
 - Tile Floor (looping)
 
 Sound
