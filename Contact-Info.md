@@ -1,14 +1,11 @@
-Veronika D
-<br>
+* Veronika D
 * vdikun@hotmail.com
 * 604-716-8903
 
-Scott Inglis
-<br>
+* Scott Inglis
 * sdcinglis@gmail.com
 * 778-837-2819
 
-Josue Pacheco
-<br>
+* Josue Pacheco
 * josuedev@gmail.com
 * 604-417-7031
