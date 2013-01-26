@@ -14,6 +14,7 @@ Josue Pacheco (joshua, josh)
 
 Devindra Payment
 * devindra@shaw.ca
+* ardnived
 
 Isha
 * isha_garg_92@yahoo.com
@@ -24,9 +25,9 @@ Jeremy Krentz
 * 778-996-8557
 
 Devon Edwards
-d.ej.edwards@gmail.com
-604 833 9239
+* d.ej.edwards@gmail.com
+* 604 833 9239
 
 Mary Pilon
-marylpilon@gmail.com
-778 866 4066
+* marylpilon@gmail.com
+* 778 866 4066
