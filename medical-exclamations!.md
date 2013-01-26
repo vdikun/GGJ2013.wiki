@@ -2,7 +2,7 @@
 - pass the scalpel
 - he's crashing!
 - get out of my way
-- this heart is in asystole, it is useless to me
+- this heart is in asystole (pronunciation guide?), it is useless to me
 - check for infection
 - check this patient's BP
 - 
