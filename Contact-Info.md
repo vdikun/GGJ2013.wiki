@@ -6,5 +6,5 @@ Scott I          sdcinglis@gmail.com    778-837-2819
 
 
 Scott Inglis
-*sdcinglis@gmail.com
-*778-837-2819
+* sdcinglis@gmail.com
+* 778-837-2819
