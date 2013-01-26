@@ -1,6 +1,6 @@
 Start Level
-- I'm a doctor dammit, not a sprinter! *
-- Doctor Dirk to the rescue. (Gotta finalize our char's name)
+-  *
+-  (Gotta finalize our char's name)
 
 Mid Level
 - Outta the way!
@@ -27,4 +27,10 @@ Success
 
 Exchanges
 - Nurse: Time of death, 1834
-- Doctor: He won't need this. (Rips out heart)
+- Doctor: He won't need this then. (Rips out heart)
+
+- Nurse: We need a heart in ER stat!
+- Doctor: I'm a doctor dammit, not a sprinter!
+
+- Nurse: The hospitals overflowing with patients!
+- Doctor: Doctor Dirk to the rescue.
