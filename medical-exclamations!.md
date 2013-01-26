@@ -1,8 +1,22 @@
-- power up
-- pass the scalpel
-- he's crashing!
-- outta the way!
-- this heart is in asystole (pronunciation guide?), it's useless to me
-- check for infection
-- check this patient's BP
-- I'm a doctor dammit, not a marathon runner!
+Start Level
+- I'm a doctor dammit, not a sprinter! *
+- Doctor Dirk to the rescue. (Gotta finalize our char's name)
+
+Mid Level
+- Outta the way!
+- BP's dropping!
+
+Hit
+- He's crashing! *
+- Check for infection!
+- Oomph!
+- I'm gonna need a crash cart!
+
+Failure
+- This heart is in asystole (pronunciation?), it's useless to me.
+- It's no use.
+
+Success
+- Made it!
+- Success!
+- Now for the fun part! *
