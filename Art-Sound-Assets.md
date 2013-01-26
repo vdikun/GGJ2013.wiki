@@ -25,7 +25,7 @@ Background
 - Tile Floor (looping)
 
 Sound
-- Voices (Kevin's helping us on this hopefully)
+- Voices (Doctor, and Nurse; Kevin's helping us on this hopefully)
 - Jump sound (Do we wanna do a mario-esque jumping sound?)
 - Slide sound
 - Punch sound
