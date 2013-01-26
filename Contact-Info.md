@@ -16,9 +16,10 @@ Devindra Payment
 * devindra@shaw.ca
 * ardnived
 
-Isha
+Isha (isha-I)
 * isha_garg_92@yahoo.com
 * 778-855-3238
+* Skype: isha.92
 
 Jeremy Krentz
 * krentzj@gmail.com
