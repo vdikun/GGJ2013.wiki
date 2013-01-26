@@ -13,7 +13,7 @@ Hit
 - I'm gonna need a crash cart!
 
 Failure
-- This heart is in asystole (/əˈsɪstəliː/), it's useless to me.
+- This heart is in asystole (asistoley), it's useless to me.
 - It's no use.
 
 Success
