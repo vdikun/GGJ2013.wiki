@@ -4,8 +4,10 @@ Start Level
 
 Mid Level
 - Outta the way!
+- You just go bull dozed.
 - BP's dropping!
 - Surgeon coming through!
+- Kapow!
 
 Hit
 - He's crashing! *
