@@ -34,3 +34,6 @@ Exchanges
 
 - Nurse: The hospitals overflowing with patients!
 - Doctor: Doctor Dirk to the rescue.
+
+- Nurse: But Doctor, he'll die.
+- Doctor: That's ridiculous.
