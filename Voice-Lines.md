@@ -37,3 +37,5 @@ Exchanges
 
 - Nurse: But Doctor, he'll die.
 - Doctor: That's ridiculous.
+
+- Nurse: I've put him under.
