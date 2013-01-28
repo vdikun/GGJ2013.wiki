@@ -2,4 +2,4 @@
 <br>
 Welcome to the GGJ2013 wiki!
 
-http://globalgamejam.org/2013/doctor-dozer-extreme-transplant-doctor
+http://globalgamejam.org/2013/doctor-dozer-extreme-transplant-surgeon
