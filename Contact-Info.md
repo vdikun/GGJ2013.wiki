@@ -8,7 +8,7 @@ Scott Inglis
 * Skype: Cyborg771
 
 Josue Pacheco (joshua, josh)
-* Twitter: @josuedev
+* Twitter: [@josuedev](https://twitter.com/josuedev)
 * g+ [Josue Pacheco](https://plus.google.com/113200988900693354694/posts)
 
 Devindra Payment
