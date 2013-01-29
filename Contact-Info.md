@@ -14,7 +14,7 @@ Josue Pacheco (joshua, josh, josuedev)
 
 Devindra Payment
 * devindra@shaw.ca
-* ardnived
+* Skype: ardnived
 
 Isha (isha-I)
 * isha_garg_92@yahoo.com
