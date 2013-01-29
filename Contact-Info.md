@@ -7,9 +7,10 @@ Scott Inglis
 * 778-837-2819
 * Skype: Cyborg771
 
-Josue Pacheco (joshua, josh)
-* Twitter: [@josuedev](https://twitter.com/josuedev)
+Josue Pacheco (joshua, josh, josuedev)
 * g+ [Josue Pacheco](https://plus.google.com/113200988900693354694/posts)
+* Twitter: [@josuedev](https://twitter.com/josuedev)
+
 
 Devindra Payment
 * devindra@shaw.ca
