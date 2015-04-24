@@ -22,8 +22,6 @@ Isha (isha-I)
 * Skype: isha.92
 
 Jeremy Krentz
-* krentzj@gmail.com
-* 778-996-8557
 
 Devon Edwards
 * d.ej.edwards@gmail.com
